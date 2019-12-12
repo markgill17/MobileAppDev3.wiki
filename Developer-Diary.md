@@ -6,18 +6,29 @@ Received design document from Matthew Durand. I read through the document multip
 Met Matthew to discuss the menu layout and a few changes. I want to up the health from 1 to something like 5 to make it less punishing. I begin my research my game. I found a 4-part YouTube tutorial which seems to cover most of what I want to do. So I watch the four parts.
 **Next**, I want to start making my game.
 
-## Week 5
+## Week 5 - _October 10th, 2019_
 I start my development by following the first tutorial video. [Here it is](https://www.youtube.com/watch?v=5M7vX_z6B9I&t=22s). I add a placeholder background to be changed later. For my other sprites, I just use regular shapes like squares and circles. My first need is to get the character to move right to the center of the screen, which I do. Using Vector2, I'm able to transform my object to the center. I then program the arrow keys to move to player up and down but I only want to let them move within a certain range so I set ```maxY``` and ```minY``` values. 
 **Next**, I want to get my obstacles to move.
 
-## Week 6
+## Week 6 - _October 13th, 2019_
 I get my obstacles to move left. I get them to detect when they collide with the player using the ```isTrigger``` function. My next goal is to get the obstacle to decrease the health of the player on collision. This is done with a ```GetComponent``` method to interact with int values in a different class.
 
 I then create a Spawnpoint, which spawns these obstacles every second or so. These obstacles get spawned in a straight line. They all decrease the health of the player. But I want to call the Spawnpoint at different places instead of just the one place. Spawnpoint 1 is at the top. Spawnpoint 2 is in the middle. And Spawnpoint 3 is on the bottom. 
 
+## Week 7 - _October 20th, 2019_
+
 I want 2 of the Spawnpoints to span obstacles at the same time. Either 1 & 2, 2 & 3 or 1 & 3. Each one one of these is an obstacle pattern. Spawnpoint 1 & 2 will be ObstaclePattern1. Spawnpoint 2 & 3 will be ObstaclePattern2. Spawnpoint 1 & 3 will be ObstaclePattern3. These 3 obstacle patterns are all packed as prefabs. The Spawnpoints are added to an array of size 3 in Spawner. This picks the obstacle patterns at random using the ```Random.Range``` function to pick a number from 1 to 3 and creates the obstacle pattern of that index.
 
 [Here is the video I followed](https://www.youtube.com/watch?v=FVCW5189evI)
+
+## Week 9 - _November 8th, 2019_
+
+I begin making menus. I follow the tutorial [here](https://www.youtube.com/watch?v=zc8ac_qUXQY&feature=youtu.be) to make a main menu with buttons for **Play**, **Options** and **Quit** and got them all functioning. 
+
+## Prototype showcase - _November 15th, 2019_
+I met with my lecturer and designer to do a prototype showcase. We were all happy with the progress.
+
+## Week 10
 
 For visual stimulation, we need to exaggerate the impact of a player/obstacle collision. The first step I took, was adding a particle effect to my obstacle. This wouldn't be displaying all time. It only gets instantiated on the frame of a player/obstacle collision. I added some color and noise to the particle effects.
 
@@ -32,6 +43,8 @@ This makes the game look a lot nicer. I add the scrolling background to the top 
 I then begin making a score manager. I have a collider behind the player that detects when an obstacle passes it. This meant to increment the score for every obstacle that doesn't hit the player, hits the score manager. 
 **Issue**: the score tracker is not accurate. It seems to return back to 0 at will. I made sure not to have any code that resets the counter.
 **Issue Resolution**: I met with Matthew and we both agreed that incrementing the score for every frame is a suitable workaround.
+
+## Week 11
 
 **Issue**: The hierarchy gets congesting with objects as the game goes on due to all the obstacle spawning.
 **Issue resolution**: I use the destroyer class to set a lifetime on the obstacles of 5 seconds or so. This means they don't go on forever when they don't collide with anything. The destroys the game object after 5 seconds. I also put a lifetime on the Spanwers which is much shorter as they only need a single frame to do their job. So I set their lifetime to 1-2 seconds.
@@ -48,6 +61,7 @@ I then make a pause UI. I create a canvas that displays the a RESUME button and 
 
 [Here is the video I follwed](https://www.youtube.com/watch?v=ft-uk8xGOTs&t=42s)
 
-I then make a tutorial level. The tutorial level moves at a slower pace and the player cannot die in it. You can use the Esc button to skip the tutorial.
+## Week 12
+
+I then make a tutorial level. The tutorial level moves at a slower pace and the player cannot die in it. You can use the Esc button to skip the tutorial. 
  
-I begin making menus. I follow the tutorial [here](https://www.youtube.com/watch?v=zc8ac_qUXQY&feature=youtu.be) to make a main menu with buttons for **Play**, **Options** and **Quit** and got them all functioning. 
