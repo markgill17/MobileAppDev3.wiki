@@ -7,6 +7,6 @@ Met Matthew to discuss the menu layout and a few changes. I want to up the healt
 **Next**, I want to start making my game.
 
 ## Week 5
-I start my development by following the first tutorial video 
+I start my development by following the first tutorial video. [Here it is](https://www.youtube.com/watch?v=5M7vX_z6B9I&t=22s). I add a placeholder background to be changed later. For my other sprites, I just use regular shapes like squares and circles. My first need is to get the character to move right to the center of the screen, which I do. Using Vector2, I'm able to transform my object to the center. 
 
 I begin making menus. I follow the tutorial [here](https://www.youtube.com/watch?v=zc8ac_qUXQY&feature=youtu.be) to make a main menu with buttons for **Play**, **Options** and **Quit** and got them all functioning. 
