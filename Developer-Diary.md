@@ -25,4 +25,24 @@ The next step is to add camera shake for on collision detection. I do this by cr
 
 Then, I add a scrolling background to my game. This gives the illusion of motion and better immersion. I do this by creating a sprite [here](https://sketch.io/sketchpad/). I ensure that both ends meet at the same Y level. This make it look like one continuous sprite as opposed to 2 cycling sprites. I set the values of ```StartX``` and ```EndX```. These values will be used to signify where the sprite starts and ends. When it goes off the screen it snaps back to the original place.
 
+This makes the game look a lot nicer. I add the scrolling background to the top too. This gives the feeling of being in an asteroid belt. I add another layer of scrolling background on the top and bottom. I put it behind the original layer, make it darker and set it to scroll at a slower speed. This gives the illusion of depth of field.
+
+[Here is the video I followed](https://www.youtube.com/watch?v=WYpmTtz8_1k)
+
+I then begin making a score manager. I have a collider behind the player that detects when an obstacle passes it. This meant to increment the score for every obstacle that doesn't hit the player, hits the score manager. 
+**Issue**: the score tracker is not accurate. It seems to return back to 0 at will. I made sure not to have any code that resets the counter.
+**Issue Resolution**: I met with Matthew and we both agreed that incrementing the score for every frame is a suitable workaround.
+
+**Issue**: The hierarchy gets congesting with objects as the game goes on due to all the obstacle spawning.
+**Issue resolution**: I use the destroyer class to set a lifetime on the obstacles of 5 seconds or so. This means they don't go on forever when they don't collide with anything. The destroys the game object after 5 seconds. I also put a lifetime on the Spanwers which is much shorter as they only need a single frame to do their job. So I set their lifetime to 1-2 seconds.
+
+Now, I want to display my health as text in the top-right corner. I start by making a text object in the Player script. I then use a ```health.ToString()``` to make it accessible. I then go back to Unity and make a UI object to the desired size and style. I then drag this UI into the ```healthDisplay```  slot in the Player script on Player.
+
+I want to display my score as text in the top-middle section. I start by making a text object in the Player script. I then use a ```score.ToString()``` to make it accessible. I then go back to Unity and make a UI object to the desired size and style. I then drag this UI into the ```scoreDisplay```  slot in the Player script on Player.
+
+
+
+
+[Here is the video I follwed](https://www.youtube.com/watch?v=ft-uk8xGOTs&t=42s)
+ 
 I begin making menus. I follow the tutorial [here](https://www.youtube.com/watch?v=zc8ac_qUXQY&feature=youtu.be) to make a main menu with buttons for **Play**, **Options** and **Quit** and got them all functioning. 
