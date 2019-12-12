@@ -64,4 +64,10 @@ I then make a pause UI. I create a canvas that displays the a RESUME button and 
 ## Week 12
 
 I then make a tutorial level. The tutorial level moves at a slower pace and the player cannot die in it. You can use the Esc button to skip the tutorial. 
+
+## Conclusion
+My developer and I feel the game is at an acceptable level. I feel my designer was very open and helpful. I was happy with the design document and sprites. The major stumbling block was the score system. First, it wouldn't register collisions on the score manager. And then secondly, it wouldn't stop going up when the game was paused or over.
+
+If I was to take this game further, I would add a scoreboard, I would add coins and I would add some sort of a daily rewards system. 
+
  
