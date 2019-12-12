@@ -42,8 +42,12 @@ I want to display my score as text in the top-middle section. I start by making 
 
 I want to display my speed as text in the top-right section. I start by making a text object in the Spawner script. I want to display speed as a counter-act to the time between spawns. As the the time between spawns goes down, the overall speed and intensity of the game is increased. I then use a ```speed.ToString()``` to make it accessible. I then go back to Unity and make a UI object to the desired size and style. I then drag this UI into the ```speedDisplay```  slot in the Spawner script on Spawner.
 
-I then
+I then make a game over UI. I create a canvas that displays the final score and and QUIT button that returns you to the main menu. When health hits 0, the canvas is activated. **Issue**: Score keeps going up even when game is over. **Issue Resolution**: I use an if/else with boolean values to stop the counter. I drag the ```gameOverUI``` into the Player slot.
+
+I then make a pause UI. I create a canvas that displays the a RESUME button and and QUIT button that returns you to the main menu. When Esc is pressed, the canvas is activated and pauses game. **Issue**: Score keeps going up even when game is paused. **Issue Resolution**: I use an if/else with boolean values to stop the counter. I drag the ```pauseMenuUI``` into the Player slot.
 
 [Here is the video I follwed](https://www.youtube.com/watch?v=ft-uk8xGOTs&t=42s)
+
+I then make a tutorial level. The tutorial level moves at a slower pace and the player cannot die in it. You can use the Esc button to skip the tutorial.
  
 I begin making menus. I follow the tutorial [here](https://www.youtube.com/watch?v=zc8ac_qUXQY&feature=youtu.be) to make a main menu with buttons for **Play**, **Options** and **Quit** and got them all functioning. 
