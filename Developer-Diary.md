@@ -36,12 +36,13 @@ I then begin making a score manager. I have a collider behind the player that de
 **Issue**: The hierarchy gets congesting with objects as the game goes on due to all the obstacle spawning.
 **Issue resolution**: I use the destroyer class to set a lifetime on the obstacles of 5 seconds or so. This means they don't go on forever when they don't collide with anything. The destroys the game object after 5 seconds. I also put a lifetime on the Spanwers which is much shorter as they only need a single frame to do their job. So I set their lifetime to 1-2 seconds.
 
-Now, I want to display my health as text in the top-right corner. I start by making a text object in the Player script. I then use a ```health.ToString()``` to make it accessible. I then go back to Unity and make a UI object to the desired size and style. I then drag this UI into the ```healthDisplay```  slot in the Player script on Player.
+Now, I want to display my health as text in the top-left corner. I start by making a text object in the Player script. I then use a ```health.ToString()``` to make it accessible. I then go back to Unity and make a UI object to the desired size and style. I then drag this UI into the ```healthDisplay```  slot in the Player script on Player.
 
 I want to display my score as text in the top-middle section. I start by making a text object in the Player script. I then use a ```score.ToString()``` to make it accessible. I then go back to Unity and make a UI object to the desired size and style. I then drag this UI into the ```scoreDisplay```  slot in the Player script on Player.
 
+I want to display my speed as text in the top-right section. I start by making a text object in the Spawner script. I want to display speed as a counter-act to the time between spawns. As the the time between spawns goes down, the overall speed and intensity of the game is increased. I then use a ```speed.ToString()``` to make it accessible. I then go back to Unity and make a UI object to the desired size and style. I then drag this UI into the ```speedDisplay```  slot in the Spawner script on Spawner.
 
-
+I then
 
 [Here is the video I follwed](https://www.youtube.com/watch?v=ft-uk8xGOTs&t=42s)
  
